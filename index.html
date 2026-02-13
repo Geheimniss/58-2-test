@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Аккордеон FAQ</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app">
+        <h2 class="title">Вопросы и ответы</h2>
+
+        <div class="accordion" id="accordion">
+            <div class="item">
+                <button class="header" type="button">
+                    <span class="question">Что такое аккордеон?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="body">
+                    <p>Это список секций, где одновременно открыт только один ответ.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <button class="header" type="button">
+                    <span class="question">Почему ответ скрыт по умолчанию?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="body">
+                    <p>Так интерфейс компактный и пользователь открывает только то, что ему нужно.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <button class="header" type="button">
+                    <span class="question">Можно ли открыть несколько ответов?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="body">
+                    <p>В этом задании — нет. Открывается только один, остальные закрываются автоматически.</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <button class="header" type="button">
+                    <span class="question">Как это работает в коде?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="body">
+                    <p>По клику мы закрываем все секции и открываем только ту, на которую нажали.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
